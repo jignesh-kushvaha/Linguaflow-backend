@@ -7,7 +7,6 @@ export class HealthService {
    * @returns success message
    */
   check() {
-    throw new NotFoundException('Error in backend');
     return {
       success: true,
       message: 'Backend is running',
